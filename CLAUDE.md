@@ -46,16 +46,13 @@ tests of a different binary. Quote the md5 of the build you actually tested.
 
 ## Branches worth keeping
 
+- **`classic-ui`** - the release line and the fork's default branch on GitHub. Everything
+  ships from here; every release is a tag on it.
 - **`snac-pr`** - PSX controllers over SNAC on stock MiSTer, nothing else. The branch an
   upstream pull request would come from.
-- **`deploy-all`** - everything: the front-end, SNAC, the analog takeover. This is the release
-  line. `disc-shelf` is its working tip; `deploy-all` trails it.
-- The analog/RGB-SCART work (reaching the menu without going through the VGA config, the
-  `fb_terminal_vga` takeover) is **already merged into the `disc-shelf`/`deploy-all` line** and
-  is not a separate branch any more.
 
-Everything else under `disc-*`, `snac-wave*`, `worktree-agent-*` is a merged feature branch or
-an agent's scratch worktree and can go.
+`deploy-all` and `disc-shelf` are **gone** - `classic-ui` replaced both. The analog/RGB-SCART
+work and the `fb_terminal_vga` takeover are merged into it, not separate branches.
 
 ## `MiSTer.ini` is sectioned, and that is the most expensive trap in this project
 
