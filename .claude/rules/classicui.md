@@ -1,6 +1,6 @@
 ---
 paths:
-  - "support/classicui/**"
+  - "**/support/classicui/**"
 ---
 # Working on the Classic Home front-end (support/classicui)
 

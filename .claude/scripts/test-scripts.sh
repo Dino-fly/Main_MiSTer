@@ -4,8 +4,8 @@
 # `set -e`/pipefail exit (the mister-deploy class of bug: a silent exit 1 on success)
 # or a dry-run that reaches for ssh shows up here and not on the device.
 # Prints PASS/FAIL per case and a TOTAL line. Run next to hooks/test-hooks.sh.
-S=$HOME/workspace/Main_MiSTer/.claude/scripts
-WT=${WT:-$HOME/workspace/Main_MiSTer-ui}   # any worktree with a Makefile
+S=$HOME/workspace/mister/Main_MiSTer/.claude/scripts
+WT=${WT:-$HOME/workspace/mister/Main_MiSTer-ui}   # any worktree with a Makefile
 export CLASSICUI_CFG=$(mktemp -d)
 printf 'MISTER_HOST=127.0.0.1\nMISTER_USER=root\n' > "$CLASSICUI_CFG/devices.env"
 pass=0; fail=0
@@ -37,7 +37,7 @@ case_ 0 "mister-log --dry-run"     "$S/mister-log" since 0 -g 'ui ' --dry-run
 case_ 0 "mister-fresh --dry-run"   "$S/mister-fresh" --restart --sys gbc --game x --launch --dry-run
 case_ 0 "mister-harness --dry-run" "$S/mister-harness" "$WT" --dry-run
 case_ 2 "mister-harness no arg"    "$S/mister-harness"
-case_ 2 "mister-build main refused" "$S/mister-build" $HOME/workspace/Main_MiSTer --allow-no-creds --dry-run
+case_ 2 "mister-build main refused" "$S/mister-build" $HOME/workspace/mister/Main_MiSTer --allow-no-creds --dry-run
 echo "== real read-only runs"
 d=$(mktemp -d); mkdir -p "$d/logs" "$d/cores"
 case_ 0 "farm-poll empty dir"      "$S/farm-poll" --dir "$d"

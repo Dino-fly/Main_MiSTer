@@ -17,7 +17,7 @@
 # parallel builds, not threads per build. ~2.5GB peak each; the Docker VM here
 # has 23.5GiB and the wave-2 farm topped out at 8 workers, so 6 is inside both.
 
-BASE=${BASE:-/Users/mister/workspace/snac-refresh}
+BASE=${BASE:-/Users/mister/workspace/mister/snac-refresh}
 TOOLS=$(cd "$(dirname "$0")" && pwd)
 LIST=${1:?usage: win_farm_snac.sh <listfile> [workers]}
 N=${2:-6}

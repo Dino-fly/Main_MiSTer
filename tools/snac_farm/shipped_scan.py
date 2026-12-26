@@ -26,7 +26,7 @@ import naming
 import records
 
 SHIPPED_FIELDS = ["core", "wave", "folder", "out_rbf", "datecode"]
-DEFAULT_WORK = "/Users/mister/workspace/snac-refresh"
+DEFAULT_WORK = "/Users/mister/workspace/mister/snac-refresh"
 
 
 def rows_from_paths(paths, wave):

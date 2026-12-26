@@ -29,8 +29,8 @@ import gh
 import naming
 import records
 
-DEFAULT_FARM = "/Users/mister/workspace/snac-build"
-DEFAULT_WORK = "/Users/mister/workspace/snac-refresh"
+DEFAULT_FARM = "/Users/mister/workspace/mister/snac-build"
+DEFAULT_WORK = "/Users/mister/workspace/mister/snac-refresh"
 ORG = "MiSTer-devel"
 
 

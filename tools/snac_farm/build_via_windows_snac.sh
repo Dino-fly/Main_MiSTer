@@ -33,7 +33,7 @@
 # 8-core/32GB box.
 
 WIN=${WIN:-dinoi@192.168.1.23}
-BASE=${BASE:-/Users/mister/workspace/snac-refresh}
+BASE=${BASE:-/Users/mister/workspace/mister/snac-refresh}
 TOOLS=${TOOLS:-$(cd "$(dirname "$0")" && pwd)}
 MODULE=${MODULE:-$BASE/psx_snac_pad.sv}
 WORK=$BASE/work-win

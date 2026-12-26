@@ -9,7 +9,7 @@ Do these in order, editing files directly; keep each file within its budget. Not
 
 2. **Feature handoff doc** (`support/classicui/docs/*-HANDOFF.md` in the worktree, if the task has one): delete every item marked done, or marked done in this session, in full - the knowledge sections stay, the todo list holds only open items. A done item's facts that are still needed move to the knowledge section in one or two lines. Commit the doc with the code it belongs to, never on its own in the main checkout.
 
-3. **`~/workspace/Main_MiSTer/.claude/ROADMAP.md`** (untracked, loaded at session start by the hook, budget 40 lines):
+3. **`~/workspace/mister/Main_MiSTer/.claude/ROADMAP.md`** (untracked, loaded at session start by the hook, budget 40 lines):
    - `## Next` - 3 to 6 numbered steps, each one line: what, the worktree/branch, the first command to run. The first step must be startable with no other reading.
    - `## Open threads` - things waiting on the owner (approvals, verdicts, questions), one line each.
    - `## Unverified` - claims from this session that no capture, harness run or build line proves yet.

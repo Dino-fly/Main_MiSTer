@@ -7,7 +7,7 @@
 # fit.summary lines the container echoed into the log, and the build time comes
 # from the RESULT line. A core with no file on disk gets no row and is listed
 # as a failure instead.
-BASE=${BASE:-/Users/mister/workspace/snac-refresh}
+BASE=${BASE:-/Users/mister/workspace/mister/snac-refresh}
 OUT=$BASE/cores
 LOGS=$BASE/logs-win
 MAN=$BASE/builds-snac.tsv
