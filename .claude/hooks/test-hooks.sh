@@ -2,7 +2,7 @@
 # Synthetic PreToolUse JSON cases for the three hooks. Prints PASS/FAIL per case.
 H="$(cd "$(dirname "$0")" && pwd)"
 export CLASSICUI_CFG=$(mktemp -d)   # isolated marker dir: no real markers touched
-MAIN="${MAIN_REPO:-$HOME/workspace/Main_MiSTer}"
+MAIN="${MAIN_REPO:-$HOME/workspace/mister/Main_MiSTer}"
 pass=0; fail=0
 case_() {  # hook expect(block|allow) cwd command
 	local hook=$1 exp=$2 cwd=$3 cmd=$4 rc out
@@ -118,7 +118,7 @@ case_ $S allow "$MAIN-ui" 'cat cfg.cpp | grep -n ini'
 case_ $S allow "$MAIN-ui" "sed -E 's/=.*/=.../' ~/.config/classicui/ss.env"
 echo "== guard-edit"
 E=guard-edit.sh
-out=$(jq -cn --arg f "$HOME/workspace/snac-build/build_via_windows7.sh" '{tool_name:"Edit",tool_input:{file_path:$f}}' | "$H/$E" 2>&1); r=$?; echo "edit of idle script -> rc $r (expect 0 since no worker runs now)"
+out=$(jq -cn --arg f "$HOME/workspace/mister/snac-build/build_via_windows7.sh" '{tool_name:"Edit",tool_input:{file_path:$f}}' | "$H/$E" 2>&1); r=$?; echo "edit of idle script -> rc $r (expect 0 since no worker runs now)"
 tmp_dir=$(mktemp -d); tmp_running="$tmp_dir/runme_hooktest.sh"; printf 'sleep 20\n' > "$tmp_running"
 bash "$tmp_running" >/dev/null 2>&1 & RP=$!; sleep 1
 out=$(jq -cn --arg f "$tmp_running" '{tool_name:"Edit",tool_input:{file_path:$f}}' | "$H/$E" 2>&1); r=$?; [ $r = 2 ] && echo "PASS running script edit blocked" || echo "FAIL running script edit allowed (rc $r)"

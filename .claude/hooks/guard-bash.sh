@@ -23,7 +23,7 @@
 # Blocked in the main checkout only: make clean, git checkout/switch of a branch.
 # Everything else, including every read, passes. Non-destructive checks fail open.
 CFG="${CLASSICUI_CFG:-$HOME/.config/classicui}"
-MAIN="${MAIN_REPO:-$HOME/workspace/Main_MiSTer}"
+MAIN="${MAIN_REPO:-$HOME/workspace/mister/Main_MiSTer}"
 IN=$(cat 2>/dev/null)
 deny() { printf 'BLOCKED by .claude/hooks/guard-bash.sh: %s\n' "$1" >&2; exit 2; }
 

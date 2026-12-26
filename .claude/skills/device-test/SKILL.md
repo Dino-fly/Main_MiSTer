@@ -2,7 +2,7 @@
 name: device-test
 description: Verify a firmware change on the real MiSTer - build, deploy, drive the UI, capture the screen - or diagnose a device symptom ("stuck", "nothing happens", "the key did nothing"). Use whenever hardware is involved; the host harness cannot see the device half.
 ---
-Scripts, absolute: `~/workspace/Main_MiSTer/.claude/scripts/` - `mister-find`, `mister-build`, `mister-deploy`, `mister-capture`, `mister-ui`, `mister-fresh`, `mister-log` (each has `--help` and `--dry-run`). Targets come from `~/.config/classicui/devices.env`, never from a literal address.
+Scripts, absolute: `~/workspace/mister/Main_MiSTer/.claude/scripts/` - `mister-find`, `mister-build`, `mister-deploy`, `mister-capture`, `mister-ui`, `mister-fresh`, `mister-log` (each has `--help` and `--dry-run`). Targets come from `~/.config/classicui/devices.env`, never from a literal address.
 
 Two helpers that replace hand-typed ssh: `mister-fresh [--restart] --sys X --game Y --launch` puts the device in a known state in one call (menu core, optional firmware restart ON the menu core so savestate setup runs, then a launch booted by this firmware); `mister-log mark` / `since <mark> -g RE` / `count RE` / `wait RE` read /tmp/debug.txt between steps, restart-aware and capped at 40 lines. Never `ssh ... tail /tmp/debug.txt` into the transcript.
 

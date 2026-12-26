@@ -40,8 +40,8 @@ import naming
 import records
 from shipped_scan import SHIPPED_FIELDS
 
-DEFAULT_FARM = "/Users/mister/workspace/snac-build"
-DEFAULT_WORK = "/Users/mister/workspace/snac-refresh"
+DEFAULT_FARM = "/Users/mister/workspace/mister/snac-build"
+DEFAULT_WORK = "/Users/mister/workspace/mister/snac-refresh"
 
 BUILD_LOGS = ("builds.tsv", "builds-win.tsv", "builds-rebuild.tsv")
 # Written by build_via_windows_snac.sh in the work directory. It carries the

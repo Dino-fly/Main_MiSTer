@@ -1,9 +1,9 @@
 ---
 paths:
-  - "user_io.h"
-  - "user_io.cpp"
-  - "snacpad.cpp"
-  - "snacpad.h"
+  - "**/user_io.h"
+  - "**/user_io.cpp"
+  - "**/snacpad.cpp"
+  - "**/snacpad.h"
   - "**/sys/**"
 ---
 # Firmware and cores are coupled

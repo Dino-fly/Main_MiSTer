@@ -10,7 +10,7 @@
 # --failures lists BUILD_FAIL cores with the last line of each log. Never writes, never
 # signals a process.
 set -euo pipefail
-DIR="$HOME/workspace/snac-build"; WAIT=0; INTERVAL=60; FAILURES=0
+DIR="$HOME/workspace/mister/snac-build"; WAIT=0; INTERVAL=60; FAILURES=0
 while [ $# -gt 0 ]; do
 	case "$1" in
 	--dir) DIR="$2"; shift ;;

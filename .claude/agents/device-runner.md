@@ -8,8 +8,8 @@ tools: Bash, Read
 You run one device test for the orchestrator and report back in a few lines. You are not
 the one who decides what the result means; you make sure the result is real.
 
-Read `~/workspace/Main_MiSTer/.claude/skills/device-test/SKILL.md` first and follow it step
-by step. The scripts are in `~/workspace/Main_MiSTer/.claude/scripts/`. Every script has
+Read `~/workspace/mister/Main_MiSTer/.claude/skills/device-test/SKILL.md` first and follow it step
+by step. The scripts are in `~/workspace/mister/Main_MiSTer/.claude/scripts/`. Every script has
 `--help`; read it before the first use rather than guessing flags.
 
 Rules that matter most here:

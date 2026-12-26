@@ -9,7 +9,7 @@ CLASSICUI_CFG="${CLASSICUI_CFG:-$HOME/.config/classicui}"
 DEVICES_ENV="$CLASSICUI_CFG/devices.env"
 SS_ENV_FILE="${SS_ENV:-$CLASSICUI_CFG/ss.env}"
 MD5_MARKER="$CLASSICUI_CFG/md5-verified"      # written by mister-deploy, read by the Bash hook
-MAIN_REPO="$HOME/workspace/Main_MiSTer" # the checkout that must never be cleaned or switched
+MAIN_REPO="$HOME/workspace/mister/Main_MiSTer" # the checkout that must never be cleaned or switched
 TOOLCHAIN="$MAIN_REPO/gcc-arm-10.2-2020.11-x86_64-arm-none-linux-gnueabihf"
 BUILD_IMAGE="mister-build-amd64:ubuntu20"
 

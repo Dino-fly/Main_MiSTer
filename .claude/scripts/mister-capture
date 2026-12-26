@@ -18,7 +18,7 @@ set -euo pipefail
 . "$(dirname "$0")/lib.sh"
 
 NAME=""; OUT=""; CORE=0; KEEP=0; DRY=0
-TOOLS_SRC="$HOME/workspace/Main_MiSTer-ui/support/classicui/tools"
+TOOLS_SRC="$HOME/workspace/mister/Main_MiSTer-ui/support/classicui/tools"
 while [ $# -gt 0 ]; do
 	case "$1" in
 	-o) OUT="$2"; shift ;;
